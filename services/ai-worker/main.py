@@ -4,6 +4,8 @@ from sentence_transformers import SentenceTransformer
 import json
 from libs.shared.utils import get_logger, settings
 
+import utils.transport
+import utils.session
 logger = get_logger("ai-worker")
 
 class AIWorker:

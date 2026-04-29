@@ -2,6 +2,8 @@ import argparse
 try:
     from services.scraper.crawler import LawCrawler
     from services.processor.vector_store import get_embeddings
+import utils.transport
+import utils.session
     HAS_LIBS = True
 except (ImportError, ModuleNotFoundError):
     HAS_LIBS = False
